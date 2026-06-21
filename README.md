@@ -23,7 +23,7 @@ A simple and responsive Todo Application built with React.js. This app helps use
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/react-todo-app.git
+git clone https://github.com/Shaban-Rasheed-dev/react-todo-app
 ```
 
 2. Navigate to the project folder:
